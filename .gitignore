@@ -1,0 +1,23 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Local SQLite database (we use cloud Postgres on Render)
+gradesystem.db
+
+# Virtual environment (if any)
+venv/
+.env/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE / editor settings
+.vscode/
+.idea/
+
+# Build artifacts (if any)
+build/
+dist/
+*.egg-info/
